@@ -336,8 +336,48 @@
             <a href="#works" data-work-link="bashikoma" class="work-link">詳しく見る <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <!-- 履修登録支援アプリ -->
+        <!-- SURREAL（VR ジェットコースター） -->
         <div data-rv data-rv-delay="100" class="bb-card scroll-card">
+          <div class="work-flagship-head work-flagship-head--surreal">
+            <span class="tag-flagship">FLAGSHIP</span>
+            <!-- VR ヘッドセットを正面から見た図。バイザー内に宇宙とレールの景色を描く -->
+            <svg class="surreal-vr" viewBox="0 0 316 104" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="sv-sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#14183F"/>
+                  <stop offset=".62" stop-color="#5B4FBF"/>
+                  <stop offset="1" stop-color="#E58C75"/>
+                </linearGradient>
+                <clipPath id="sv-visor"><rect x="90" y="25" width="136" height="54" rx="17"/></clipPath>
+              </defs>
+              <!-- ストラップ -->
+              <rect x="58" y="42" width="24" height="20" rx="6" fill="#8F89CF"/>
+              <rect x="234" y="42" width="24" height="20" rx="6" fill="#8F89CF"/>
+              <!-- 本体 -->
+              <rect x="78" y="14" width="160" height="76" rx="26" fill="#25244F"/>
+              <path d="M144 90 Q158 78 172 90 Z" fill="#F5F4FB"/>
+              <!-- バイザー内の景色 -->
+              <g clip-path="url(#sv-visor)">
+                <rect x="90" y="25" width="136" height="54" fill="url(#sv-sky)"/>
+                <circle cx="108" cy="36" r="1.2" fill="#fff"/><circle cx="131" cy="31" r="1" fill="#fff"/>
+                <circle cx="150" cy="38" r="1.1" fill="#fff"/><circle cx="214" cy="33" r="1.2" fill="#fff"/>
+                <circle cx="196" cy="45" r="10" fill="#F2926B"/>
+                <circle cx="192" cy="42" r="3" fill="#E27A56"/>
+                <rect x="90" y="56" width="136" height="23" fill="#1E1B45"/>
+                <!-- レール（消失点に向かって収束） -->
+                <path d="M158 56 L116 79 M158 56 L200 79" stroke="#B9B3E3" stroke-width="1.6" fill="none"/>
+                <path d="M153 62 H163 M148 66 H168 M141 71 H175 M133 77 H183" stroke="#8F89CF" stroke-width="1.4"/>
+              </g>
+            </svg>
+          </div>
+          <div class="work-body">
+            <h3 class="work-title">SURREAL（VR ジェットコースター）</h3>
+            <p class="work-desc work-desc--gap">一橋祭で出展してきた VR ジェットコースター企画。一橋大学のキャンパスを Unreal Engine で再現。</p>
+            <a href="#works" data-work-link="surreal" class="work-link">詳しく見る <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <!-- 履修登録支援アプリ -->
+        <div data-rv data-rv-delay="200" class="bb-card scroll-card">
           <div class="work-thumb work-visual work-visual--degree">
             <span class="tag-status tag-status--live">公開中</span>
             <div class="work-visual-frame degree-map" aria-hidden="true">
@@ -357,25 +397,6 @@
             <h3 class="work-title">HitPick（時間割構築検証アプリ）</h3>
             <p class="work-desc work-desc--gap">進級・卒業できる履修登録を支援する学生向け Web サービス。大学の規定をシステムに落とし込み、時間割を検証します。</p>
             <a href="#works" data-work-link="hitpick" class="work-link">詳しく見る <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <!-- SURREAL（VR ジェットコースター） -->
-        <div data-rv data-rv-delay="200" class="bb-card scroll-card">
-          <div class="work-thumb work-visual work-visual--surreal">
-            <div class="work-visual-frame surreal-ride" aria-hidden="true">
-              <div class="visual-kicker">VR COASTER</div>
-              <svg class="surreal-track" viewBox="0 0 212 60" focusable="false">
-                <path d="M4 50 C34 50 40 12 70 12 S104 52 132 40 S172 8 208 16" fill="none" stroke="#AFA8DD" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="70" cy="12" r="4.5" fill="#6C5FC7"/>
-                <circle cx="132" cy="40" r="3" fill="#B9B3E3"/>
-                <circle cx="208" cy="16" r="3" fill="#B9B3E3"/>
-              </svg>
-            </div>
-          </div>
-          <div class="work-body">
-            <h3 class="work-title">SURREAL（VR ジェットコースター）</h3>
-            <p class="work-desc">一橋祭で出展してきた VR ジェットコースター企画。キャンパスを出発し、密林や海の底、宇宙、溶岩の地底へと駆け抜けます。</p>
-            <a href="#works" data-work-link="surreal" class="work-link">詳しく見る <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <!-- 混雑状況可視化システム -->
