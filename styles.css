@@ -209,6 +209,8 @@ body { margin: 0; }
 .tag-status::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
 .tag-status--dev { color: #0E6B74; border-color: #C6E8EA; }
 .tag-status--plan { color: #7E8890; }
+.tag-status--live { color: #2F7D5B; border-color: #CBE6D9; }
+.tag-status--end { color: #7E8890; }
 .work-visual { align-items: flex-start; flex-direction: column; justify-content: flex-start; gap: 16px; padding: 22px; overflow: hidden; }
 .work-visual::before { content: ''; position: absolute; width: 210px; height: 210px; border-radius: 50%; top: -118px; right: -84px; background: rgba(255,255,255,.52); }
 .work-visual--degree { background: linear-gradient(145deg,#EFF8F8,#DBF0F1); }

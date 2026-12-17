@@ -28,14 +28,14 @@
       note: 'バシコマ開発者インタビュー記事'
     },
     hitpick: {
-      url: 'https://hitpick-demo.ls-personal.workers.dev',
-      label: '学生向け Web サービス（デモ版）',
-      note: '履修登録支援アプリのデモ版'
+      url: 'https://hitpick.bashicom.org/',
+      label: 'HitPick',
+      note: '時間割構築検証アプリ'
     },
     contest: {
       url: 'https://bri-dge-ai.github.io/ai-business-contest-lp/',
       label: 'AI ビジネスコンテスト特設サイト',
-      note: 'AI ビジネスコンテストの特設 LP'
+      note: 'AI ビジネスコンテスト（第1回・終了）の特設 LP'
     },
     'sns-x': {
       url: 'https://x.com/HitComputerClub',

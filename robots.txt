@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bashi-com.github.io/bashicom-web/sitemap.xml
+Sitemap: https://bashicom.org/sitemap.xml
