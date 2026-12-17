@@ -32,6 +32,11 @@
       label: 'HitPick',
       note: '時間割構築検証アプリ'
     },
+    surreal: {
+      url: 'https://surreal.bashicom.org/',
+      label: 'SURREAL',
+      note: '一橋祭 VR ジェットコースター企画の特設サイト'
+    },
     contest: {
       url: 'https://bri-dge-ai.github.io/ai-business-contest-lp/',
       label: 'AI ビジネスコンテスト特設サイト',

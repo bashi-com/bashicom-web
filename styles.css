@@ -215,10 +215,12 @@ body { margin: 0; }
 .work-visual::before { content: ''; position: absolute; width: 210px; height: 210px; border-radius: 50%; top: -118px; right: -84px; background: rgba(255,255,255,.52); }
 .work-visual--degree { background: linear-gradient(145deg,#EFF8F8,#DBF0F1); }
 .work-visual--crowd { background: linear-gradient(145deg,#F0F6F8,#DDEAF0); }
+.work-visual--surreal { background: linear-gradient(145deg,#F5F4FB,#E6E3F5); }
 .work-visual--contest { background: linear-gradient(145deg,#F4F7F4,#E3EEE9); }
 .work-visual .tag-status { position: relative; top: auto; left: auto; z-index: 1; flex: none; }
 .work-visual-frame { position: relative; z-index: 1; align-self: center; width: 242px; height: 108px; flex: none; padding: 13px 15px; border: 1px solid rgba(255,255,255,.8); border-radius: 10px; background: rgba(255,255,255,.79); box-shadow: 0 10px 24px rgba(32,74,80,.08); color: #315A60; }
-.work-visual--crowd .work-visual-frame { margin-top: 43px; }
+.work-visual--crowd .work-visual-frame,
+.work-visual--surreal .work-visual-frame { margin-top: 43px; }
 .visual-kicker { font-family: 'IBM Plex Mono', monospace; font-size: 8px; font-weight: 600; letter-spacing: .12em; color: #719398; }
 .degree-summary { display: flex; justify-content: space-between; align-items: baseline; margin-top: 10px; font-size: 9px; color: #6C8589; }
 .degree-summary strong { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #176F78; }
@@ -240,6 +242,7 @@ body { margin: 0; }
 .crowd-signal i:nth-child(2) { width: 29px; height: 29px; }
 .crowd-signal b { width: 6px; height: 6px; border-radius: 50%; background: #16808B; }
 .crowd-legend { position: absolute; right: 15px; bottom: 10px; display: flex; gap: 18px; font-family: 'IBM Plex Mono', monospace; font-size: 7px; color: #91A8AB; }
+.surreal-track { display: block; width: 100%; height: 60px; margin-top: 8px; }
 .contest-steps { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; }
 .contest-steps div { width: 48px; text-align: center; }
 .contest-steps span { display: block; width: 21px; height: 21px; margin: 0 auto 5px; padding-top: 5px; border-radius: 6px; background: #D6EAE0; color: #428171; font-family: 'IBM Plex Mono', monospace; font-size: 7px; }
