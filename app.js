@@ -1,6 +1,7 @@
 /* Bashi.com ランディングページの挙動
    元の BashiDirB.dc.html の DCLogic を素のDOM操作へ移植。
    - 入会フォームリンクの差し込み（data-join-form）
+   - お問い合わせフォームリンクの差し込み（data-contact-form）
    - 実績カードの外部リンク差し込み・確認モーダル（data-work-link）
    - reading progress（スクロール進捗バー）
    - ナビのアクティブ表示
@@ -16,6 +17,10 @@
      リンクになり、新しいタブで開きます。
      空文字のままなら、従来どおりページ内リンクとして動きます。 */
   var JOIN_FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfv93DnFKDfqQBce8F_tWRE9RMZtyJOglarSwz1KtF5ZK9uHQ/viewform';
+
+  /* ▼ 汎用お問い合わせ用 Google Form のURL（data-contact-form が付いたリンクに差し込む）。
+     空文字のままなら、ページ内リンクとして動きます。 */
+  var CONTACT_FORM_URL = 'https://forms.gle/rtAbtECZs7L698Q98';
 
   /* ▼ 確認モーダルを挟んで開く外部リンク（実績カード・SNS ボタン共通）。
      URL を差し替えるだけで反映されます。
@@ -63,11 +68,11 @@
   var progress = document.getElementById('bb-progress');
   var SECTIONS = ['about', 'activities', 'works', 'join', 'partners', 'faq'];
 
-  /* ---- 入会フォームリンク ---- */
-  function initJoinLinks() {
-    if (!JOIN_FORM_URL) return;
-    document.querySelectorAll('a[data-join-form]').forEach(function (a) {
-      a.href = JOIN_FORM_URL;
+  /* ---- 入会・お問い合わせフォームリンク ---- */
+  function initFormLinks(selector, url) {
+    if (!url) return;
+    document.querySelectorAll(selector).forEach(function (a) {
+      a.href = url;
       a.target = '_blank';
       a.rel = 'noopener';
     });
@@ -308,7 +313,8 @@
   }
 
   function init() {
-    initJoinLinks();
+    initFormLinks('a[data-join-form]', JOIN_FORM_URL);
+    initFormLinks('a[data-contact-form]', CONTACT_FORM_URL);
     initWorkLinks();
     initReveal();
     initCounters();
